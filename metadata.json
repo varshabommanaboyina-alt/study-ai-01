@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "StudyAI - Your Personal AI Study Companion for document summaries, flashcards, AI quizzes, study schedules, and performance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
